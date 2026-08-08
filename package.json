@@ -1,0 +1,22 @@
+{
+  "name": "project-root",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "postinstall": "npm --prefix frontend install && npm --prefix backend install",
+    "client": "cd frontend && npm run dev",
+    "server": "cd backend && node server.js",
+    "dev": "concurrently -k -n \"server,client\" -c \"cyan,magenta\" \"npm run server\" \"npm run client\"",
+    "build": "cd frontend && npm run build",
+    "start": "node backend/server.js",
+    "lint": "cd frontend && npm run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.4"
+  }
+}

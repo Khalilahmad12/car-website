@@ -1,0 +1,13 @@
+[
+  {
+    "id": "usr_1785905835680hnmaf",
+    "firstName": "Simon",
+    "lastName": "Burns",
+    "email": "kheelomahi1234@gmail.com",
+    "phone1": "03466273523",
+    "password": "$2a$10$43U8LasuFSh69OW.LQGjhONXIHiNs/8.hfSA7GO9DxHVfPi9gnVc.",
+    "role": "admin",
+    "isActive": true,
+    "createdAt": "2026-08-05T04:57:15.680Z"
+  }
+]

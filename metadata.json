@@ -1,0 +1,6 @@
+{
+  "name": "Car Select Leasing Portal",
+  "description": "Premium car search and flexible contract hire leasing portal with dynamic monthly budget filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
